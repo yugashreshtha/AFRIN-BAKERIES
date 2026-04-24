@@ -1,0 +1,19 @@
+<svg width="900" height="700" viewBox="0 0 900 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="700" rx="44" fill="url(#bg)"/>
+<ellipse cx="450" cy="602" rx="226" ry="30" fill="#402318" fill-opacity="0.48"/>
+<path d="M286 531C286 501.729 309.729 478 339 478H561C590.271 478 614 501.729 614 531V555C614 584.271 590.271 608 561 608H339C309.729 608 286 584.271 286 555V531Z" fill="#EEDBC4"/>
+<path d="M326 437C326 410.49 347.49 389 374 389H526C552.51 389 574 410.49 574 437V478H326V437Z" fill="#F7EEE4"/>
+<path d="M358 366C358 342.252 377.252 323 401 323H499C522.748 323 542 342.252 542 366V389H358V366Z" fill="#FFF7EF"/>
+<rect x="405" y="244" width="12" height="79" rx="6" fill="#E8D7BF"/>
+<rect x="444" y="223" width="12" height="100" rx="6" fill="#E8D7BF"/>
+<rect x="483" y="251" width="12" height="72" rx="6" fill="#E8D7BF"/>
+<path d="M411 219C411 205.193 422.193 194 436 194C436 207.807 424.807 219 411 219Z" fill="#D7AE61"/>
+<path d="M450 198C450 184.193 461.193 173 475 173C475 186.807 463.807 198 450 198Z" fill="#D7AE61"/>
+<path d="M489 226C489 212.193 500.193 201 514 201C514 214.807 502.807 226 489 226Z" fill="#D7AE61"/>
+<defs>
+<linearGradient id="bg" x1="86" y1="58" x2="814" y2="640" gradientUnits="userSpaceOnUse">
+<stop stop-color="#150A07"/>
+<stop offset="1" stop-color="#2F170E"/>
+</linearGradient>
+</defs>
+</svg>

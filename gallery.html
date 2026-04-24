@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Afrin Bakeries</title>
+  <meta name="description" content="A premium-style gallery page for Afrin Bakeries, showcasing custom home-bakery cakes for every occasion in Purulia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="gallery">
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__shine"></div>
+    <div class="loader__content">
+      <p class="loader__eyebrow">VISUAL COLLECTION</p>
+      <h1 class="loader__brand">Afrin Bakeries</h1>
+      <div class="loader__line"><span></span></div>
+      <p class="loader__sub">Softly revealing the gallery.</p>
+    </div>
+  </div>
+
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand__script">Afrin Bakeries</span>
+        <span class="brand__meta">HOME BAKERY · PURULIA</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="celebrations.html">Celebrations</a>
+        <a href="gallery.html" class="is-active">Gallery</a>
+        <a href="contact.html">Order</a>
+      </nav>
+      <a class="desktop-cta btn btn--solid" href="contact.html">Order Now</a>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu__panel glass-panel">
+        <a href="index.html">Home</a>
+        <a href="celebrations.html">Celebrations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Order</a>
+      </div>
+    </div>
+
+    <main>
+      <section class="page-hero section">
+        <div class="section-heading reveal">
+          <span class="eyebrow">DESIGN LANGUAGE</span>
+          <h1>Minimal visuals for a premium bakery presence.</h1>
+          <p>This page is built to showcase cake photos once the client shares them. For now, it uses elegant placeholders so the site already feels launch-ready.</p>
+        </div>
+      </section>
+
+      <section class="section gallery-grid">
+        <article class="gallery-card glass-panel reveal">
+          <img src="assets/img/cake-hero.svg" alt="Designer cake mockup" />
+          <div>
+            <h3>Signature Designer Cake</h3>
+            <p>Luxury finish, celebration-led composition.</p>
+          </div>
+        </article>
+        <article class="gallery-card glass-panel reveal reveal-delay-1">
+          <img src="assets/img/cake-heart.svg" alt="Love cake mockup" />
+          <div>
+            <h3>Romantic Minimal Cake</h3>
+            <p>Soft palette with a more intimate mood.</p>
+          </div>
+        </article>
+        <article class="gallery-card glass-panel reveal reveal-delay-2">
+          <img src="assets/img/cake-birthday.svg" alt="Birthday cake mockup" />
+          <div>
+            <h3>Birthday Statement Cake</h3>
+            <p>Playful structure with cleaner styling.</p>
+          </div>
+        </article>
+        <article class="gallery-card glass-panel reveal reveal-delay-3">
+          <img src="assets/img/cake-wedding.svg" alt="Wedding cake mockup" />
+          <div>
+            <h3>Wedding & Anniversary</h3>
+            <p>Elegant layering designed to feel premium.</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <p class="footer__brand">Afrin Bakeries</p>
+        <p class="footer__meta">Home bakery · Purulia · Custom & designer cakes</p>
+      </div>
+      <div class="footer__links">
+        <a href="index.html">Home</a>
+        <a href="celebrations.html">Celebrations</a>
+        <a href="contact.html">Order</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="mobile-actions">
+    <a href="index.html">Home</a>
+    <a href="contact.html" class="is-highlighted">Order</a>
+    <a href="celebrations.html">Occasions</a>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
